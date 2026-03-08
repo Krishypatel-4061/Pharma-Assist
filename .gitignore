@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project specific
+*.csv
+# If you want to keep the example 10.csv, you can add !10.csv, but typically we ignore generated CSVs.
+!10.csv
+.DS_Store
